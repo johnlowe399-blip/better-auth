@@ -15,3 +15,4 @@ catalog:
   "unbuild": "^3.5.0"
   "typescript": "^5.9.2"
   "vitest": "^3.2.4"
+trustLockfile: true
